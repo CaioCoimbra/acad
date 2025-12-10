@@ -1,0 +1,169 @@
+:root {
+  --main-color: black;
+  --secont-color: white;
+}
+
+
+ul {
+  list-style: none;
+  gap: 25px;
+  display: flex;
+  flex-direction: column;
+  margin: 20px 0;
+}
+
+li {
+  border: 2.5px var(--secont-color) solid;
+  min-height: 250px;
+  width: 85vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 5px;
+  border-radius: 15px;
+
+  div {
+    flex: 1;
+    width: 100%;
+    display: flex;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      margin-top: 10%;
+    }
+  }
+}
+
+.button-add {
+  background-color: transparent;
+  border: transparent;
+  color: var(--secont-color);
+  font-size: x-large;
+  font-weight: 500;
+  width: fit-content;
+  margin: auto;
+  cursor: pointer;
+}
+
+#series {
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.repeticoes {
+  background-color: transparent;
+  border: transparent;
+  color: var(--secont-color);
+  width: 3ch;
+  font-size: larger;
+  border-bottom: 1px var(--secont-color) solid;
+  text-align: right;
+}
+
+.vezes {
+  width: 2ch;
+}
+
+dialog {
+  width: 90vw;
+  min-height: 50vh;
+  border: none;
+  margin: auto auto;
+  position: fixed;
+  border: 2.5px var(--secont-color) solid;
+  background-color: var(--main-color);
+  color: var(--secont-color);
+  border-radius: 10px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    font-size: larger;
+
+    input {
+      border: 1px solid var(--secont-color);
+      border-radius: 15px;
+      font-size: 16px;
+      padding: 0 5px;
+    }
+  }
+
+  button {
+    border: none;
+    background-color: transparent;
+    color: var(--secont-color);
+    font-size: large;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    cursor: pointer;
+  }
+}
+
+dialog[open] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+dialog::backdrop {
+  backdrop-filter: blur(15px);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+#fecharModal {
+  position: fixed;
+  top: 0;
+  margin: 2vh 5vw;
+  right: 0;
+
+  border: none;
+  background-color: transparent;
+  color: var(--secont-color);
+  font-size: 20px;
+  cursor: pointer;
+
+  text-decoration: none;
+}
+
+.modifiers {
+  display: flex;
+  justify-content: flex-end;
+  max-height: 30px;
+  padding: 0 5%;
+  width: 80vw;
+  gap: 10px;
+  margin-top: 8%;
+
+  button {
+    height: 20px;
+    width: 20px;
+    background-color: transparent;
+    border: none;
+
+    img {
+      filter: invert(1);
+      height: 20px;
+    }
+  }
+}
+
+.buttonTheme {
+  position: absolute;
+  right: 0;
+  border: none;
+  background-color: transparent;
+  filter: invert(1);
+  margin: 0 5vw;
+  display: flex;
+
+  img {
+    height: 20px;
+  }
+}

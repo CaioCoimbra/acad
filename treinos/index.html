@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Trackin'</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/treinos.css">
+  <link rel="stylesheet" href="../css/animacoes.css">
+</head>
+
+<body>
+  <header>
+    <h1>Exercícios</h1>
+    <button onclick="mudarTema()" class="buttonTheme">
+      <img src="../img/icons/moon-fill.svg" alt="">
+    </button>
+  </header>
+  <main>
+    <section>
+      <ul id="lista-treinos">
+      </ul>
+      <button class="button-add" id="treino-add" onclick="abrirModal()">
+        Adicionar
+      </button>
+    </section>
+    <dialog id="modal-add">
+      <button id="fecharModal" onclick="fecharModal()">X</button>
+      <h2>Adicionar</h2>
+      <div>
+        <label for="treino">Nome do Treino</label>
+        <input type="text" name="treino" required />
+        <label for="numSeries">Número de Séries</label>
+        <input type="tel" name="numSeries" maxlength="2" />
+      </div>
+      <button onclick="novoTreino()">Criar</button>
+    </dialog>
+  </main>
+  <script src="../js/treinos.js"></script>
+</body>
+
+</html>
